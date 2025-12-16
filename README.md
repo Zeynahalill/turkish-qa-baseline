@@ -1,4 +1,4 @@
-print("""
+
 
 🤖 QA Model Project (Turkish)
 
@@ -23,4 +23,3 @@ print("""
 🚀 Purpose:
 This project was developed for learning and experimentation and serves as a baseline
 for future improvements using advanced NLP models.
-""")
